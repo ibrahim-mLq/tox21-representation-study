@@ -14,3 +14,7 @@ def load():
         with gzip.open(io.BytesIO(r.content), 'rt') as f:
             RAW.write_text(f.read(), encoding='utf-8')
     return pd.read_csv(RAW)
+
+def get_task(df, task):
+    sub = df[['smiles', task]].dropna().reset_index(drop=True)
+    return sub['smiles'].tolist(), sub[task].astype(int).to_numpy()

@@ -1,0 +1,15 @@
+Day 2
+
+Morgan fingerprints (radius 2, 2048 bits) + logreg 
+(max_iter 2000, class_weight balanced), NR-AR, random split 80/10/10, seed 42.
+
+- 7,432 out of 7,439 usable molecules labelled (7 parse failures).
+- train 5,945 / valid 743 / test 744. Test actives 26 (3.5%).
+- AUC-ROC 0.759
+- AUC-PR  0.453 (baseline = prevalence = 0.035, so 13x)
+- Comparable to MoleculeNet's logreg Tox21 ROC-AUC ~0.79, random split.
+  Close enough to believe the pipeline.
+- caveaut; AUC-PR on 26 positives is unstable. (not precise)
+
+Decision: 80/10/10 three-way split from the start, GNN has a 
+validation set in week 3 without changing the splits.
