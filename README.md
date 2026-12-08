@@ -14,7 +14,7 @@ Chemical datasets are full of near-duplicate molecules. Split them randomly and
 a model gets tested on structures its already seen, so the score
 looks better than the model is. Split by scaffold and the test molecules start to look unfamiliar.
 
-That matters because the whole point of these models is ranking new chemistry —
+That matters because the whole point of these models is ranking new chemistry 
 deciding which compounds are worth the cost of a lab assay. A model that only
 ranks well among familiar structures is reliable exactly where it isn't needed.
 
@@ -31,7 +31,7 @@ ranks well among familiar structures is reliable exactly where it isn't needed.
 - Notes on what would be required before something like this could inform a
   clinical or regulatory decision.
 
-Nothing here is novel — scaffold splits are known to be harder. The aim is a
+Nothing here is novel; scaffold splits are known to be harder. The aim is a
 careful measurement, honestly reported, with a usable output.
 
 ## Data used
