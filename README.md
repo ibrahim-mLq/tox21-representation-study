@@ -11,9 +11,8 @@ This project is a work in progress and will be completed by early-mid january.
 ## Why?
 
 Chemical datasets are full of near-duplicate molecules. Split them randomly and
-a model gets tested on structures it has basically already seen, so the score
-looks better than the model is. Split by scaffold and the test molecules are
-genuinely unfamiliar.
+a model gets tested on structures its already seen, so the score
+looks better than the model is. Split by scaffold and the test molecules start to look unfamiliar.
 
 That matters because the whole point of these models is ranking new chemistry —
 deciding which compounds are worth the cost of a lab assay. A model that only
