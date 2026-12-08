@@ -32,7 +32,7 @@ ranks well among familiar structures is reliable exactly where it isn't needed.
   clinical or regulatory decision.
 
 Nothing here is novel; scaffold splits are known to be harder. The aim is a
-careful measurement, honestly reported, with a usable output.
+careful measurement with a usable output.
 
 ## Data used
 
