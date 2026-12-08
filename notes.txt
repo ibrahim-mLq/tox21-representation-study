@@ -9,7 +9,19 @@ Morgan fingerprints (radius 2, 2048 bits) + logreg
 - AUC-PR  0.453 (baseline = prevalence = 0.035, so 13x)
 - Comparable to MoleculeNet's logreg Tox21 ROC-AUC ~0.79, random split.
   Close enough to believe the pipeline.
-- caveaut; AUC-PR on 26 positives is unstable. (not precise)
+- caveat; AUC-PR on 26 positives is unstable. (not precise)
 
 Decision: 80/10/10 three-way split from the start, GNN has a 
 validation set in week 3 without changing the splits.
+
+
+
+
+
+model	    split	    n_test	    actives	  auc_roc	    auc_pr	    baseline
+logreg	  random	    744	      26	        0.759	    0.453	      0.035
+rf	      random	    744	      26	        0.830	    0.502	      0.035
+logreg	  scaffold	  744	      45	        0.680	    0.395	      0.060
+rf	      scaffold	  744	      45	        0.720	    0.451	      0.060
+
+// RF beats logreg on both splits, and the gap between them is about the same size as the split effect on some metric
